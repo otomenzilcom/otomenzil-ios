@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* OtoMenzilApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* OtoMenzilApp.swift */; };
+		AA0000010000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000002 /* ContentView.swift */; };
+		AA0000010000000000000003 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000003 /* Config.swift */; };
+		AA0000010000000000000004 /* Car.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000004 /* Car.swift */; };
+		AA0000010000000000000005 /* BlogPost.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000005 /* BlogPost.swift */; };
+		AA0000010000000000000006 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000006 /* APIClient.swift */; };
+		AA0000010000000000000007 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000007 /* HomeView.swift */; };
+		AA0000010000000000000008 /* CarListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000008 /* CarListView.swift */; };
+		AA0000010000000000000009 /* CarDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000009 /* CarDetailView.swift */; };
+		AA000001000000000000000A /* SharedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000000A /* SharedViews.swift */; };
+		AA000001000000000000000B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000000B /* Assets.xcassets */; };
+		AA000001000000000000000C /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000000D /* AppTheme.swift */; };
+		AA000001000000000000000D /* CarPriceFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000000E /* CarPriceFormatter.swift */; };
+		AA000001000000000000000E /* CarPriceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000000F /* CarPriceView.swift */; };
+		AA000001000000000000000F /* CarSpecDeckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000010 /* CarSpecDeckView.swift */; };
+		AA0000010000000000000010 /* CarCatalogCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000011 /* CarCatalogCardView.swift */; };
+		AA0000010000000000000011 /* ShellModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000012 /* ShellModels.swift */; };
+		AA0000010000000000000012 /* AppNavigationStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000013 /* AppNavigationStore.swift */; };
+		AA0000010000000000000013 /* SiteLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000014 /* SiteLogoView.swift */; };
+		AA0000010000000000000014 /* SiteNavbarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000015 /* SiteNavbarView.swift */; };
+		AA0000010000000000000015 /* ToolsSubnavView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000016 /* ToolsSubnavView.swift */; };
+		AA0000010000000000000016 /* MobileDrawerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000017 /* MobileDrawerView.swift */; };
+		AA0000010000000000000017 /* AppShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000018 /* AppShellView.swift */; };
+		AA0000010000000000000018 /* WebHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000019 /* WebHomeView.swift */; };
+		AA0000010000000000000019 /* SiteBootstrap.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001A /* SiteBootstrap.swift */; };
+		AA000001000000000000001B /* WebFilterField.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001B /* WebFilterField.swift */; };
+		AA000001000000000000001C /* BrandLogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001C /* BrandLogoView.swift */; };
+		AA000001000000000000001D /* CarCardIdentityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001D /* CarCardIdentityView.swift */; };
+		AA000001000000000000001E /* CarSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001E /* CarSearchEngine.swift */; };
+		AA000001000000000000001F /* CarSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000001F /* CarSearchView.swift */; };
+		AA0000010000000000000020 /* CompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000020 /* CompareView.swift */; };
+		AA0000010000000000000021 /* BrandsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000021 /* BrandsView.swift */; };
+		AA0000010000000000000022 /* RankedCarsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000022 /* RankedCarsView.swift */; };
+		AA0000010000000000000023 /* OtvCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000023 /* OtvCalculator.swift */; };
+		AA0000010000000000000024 /* OtvExemptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000024 /* OtvExemptionView.swift */; };
+		AA0000010000000000000025 /* MtvCalculationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000025 /* MtvCalculationView.swift */; };
+		AA0000010000000000000026 /* AuthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000026 /* AuthModels.swift */; };
+		AA0000010000000000000027 /* AuthStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000027 /* AuthStore.swift */; };
+		AA0000010000000000000028 /* AuthModalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000028 /* AuthModalView.swift */; };
+		AA0000010000000000000062 /* GarageOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000062 /* GarageOnboardingView.swift */; };
+		AA00000100000000000000A1 /* AuthLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000100000000000000A1 /* AuthLaunchView.swift */; };
+		AA0000010000000000000063 /* PageLoadingOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000063 /* PageLoadingOverlay.swift */; };
+		AA0000010000000000000064 /* UsernameOnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000064 /* UsernameOnboardingView.swift */; };
+		AA0000010000000000000029 /* HTMLContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000029 /* HTMLContentView.swift */; };
+		AA000001000000000000002A /* BlogArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000002A /* BlogArchiveView.swift */; };
+		AA000001000000000000002B /* BlogDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000002B /* BlogDetailView.swift */; };
+		AA000001000000000000002C /* ToolViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000002C /* ToolViews.swift */; };
+		AA000001000000000000002D /* VehicleLoanCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000002D /* VehicleLoanCalculator.swift */; };
+		AA000001000000000000002F /* EngagementModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000002F /* EngagementModels.swift */; };
+		AA0000010000000000000030 /* EngagementAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000030 /* EngagementAPI.swift */; };
+		AA0000010000000000000031 /* ChargingSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000031 /* ChargingSimulator.swift */; };
+		AA0000010000000000000032 /* EngagementViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000032 /* EngagementViews.swift */; };
+		AA0000010000000000000033 /* AppFont.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000033 /* AppFont.swift */; };
+		AA0000010000000000000034 /* AdvancedSearchModalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000034 /* AdvancedSearchModalView.swift */; };
+		AA0000010000000000000035 /* WebCommentsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000035 /* WebCommentsSection.swift */; };
+		AA0000010000000000000036 /* GoogleSignInButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000036 /* GoogleSignInButton.swift */; };
+		AA0000010000000000000037 /* EpdkStationsData.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000037 /* EpdkStationsData.swift */; };
+		AA0000010000000000000038 /* ComparisonBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000038 /* ComparisonBuilder.swift */; };
+		AA0000010000000000000039 /* StationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000039 /* StationsView.swift */; };
+		AA0000010000000000000041 /* BlogPostCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000041 /* BlogPostCardView.swift */; };
+		AA0000010000000000000042 /* LocalAuthSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000042 /* LocalAuthSession.swift */; };
+		AA0000010000000000000043 /* MobileCampaignManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000043 /* MobileCampaignManager.swift */; };
+		AA0000010000000000000044 /* CarTechSpecBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000044 /* CarTechSpecBuilder.swift */; };
+		AA0000010000000000000045 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000045 /* ShareSheet.swift */; };
+		AA0000010000000000000046 /* MobileCampaignPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000046 /* MobileCampaignPopupView.swift */; };
+		AA0000010000000000000047 /* MtvCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000047 /* MtvCalculator.swift */; };
+		AA0000010000000000000048 /* ToastBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000048 /* ToastBannerView.swift */; };
+		AA0000010000000000000049 /* CompareCarModelPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000049 /* CompareCarModelPicker.swift */; };
+		AA000001000000000000004A /* VehicleLoanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000004A /* VehicleLoanView.swift */; };
+		AA000001000000000000004B /* VehicleLoanGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000004B /* VehicleLoanGuideView.swift */; };
+		AA000001000000000000004C /* PushNotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000004C /* PushNotificationService.swift */; };
+		AA0000010000000000000050 /* AccountViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000050 /* AccountViews.swift */; };
+		AA0000010000000000000051 /* DataVerificationBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000051 /* DataVerificationBadgeView.swift */; };
+		AA0000010000000000000052 /* WebArticleTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000052 /* WebArticleTable.swift */; };
+		AA0000010000000000000053 /* AppBootstrapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000053 /* AppBootstrapView.swift */; };
+		AA0000010000000000000054 /* BottomTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000054 /* BottomTabBarView.swift */; };
+		AA0000010000000000000055 /* ProfileMenuPopover.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000055 /* ProfileMenuPopover.swift */; };
+		AA0000010000000000000056 /* ShellBootstrapCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000056 /* ShellBootstrapCache.swift */; };
+		AA0000010000000000000057 /* AdSlotModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000057 /* AdSlotModels.swift */; };
+		AA0000010000000000000058 /* AdSlotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000058 /* AdSlotView.swift */; };
+		AA0000010000000000000059 /* CarDetailPricePanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000059 /* CarDetailPricePanel.swift */; };
+		AA000001000000000000005A /* CarSummaryCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005A /* CarSummaryCardView.swift */; };
+		AA000001000000000000005B /* EngineeringLabSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005B /* EngineeringLabSection.swift */; };
+		AA000001000000000000005C /* AppPreferencesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005C /* AppPreferencesStore.swift */; };
+		AA000001000000000000005D /* SimilarCarsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005D /* SimilarCarsEngine.swift */; };
+		AA000001000000000000005E /* CarSummaryBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005E /* CarSummaryBuilder.swift */; };
+		AA000001000000000000005F /* EngineeringLabSimulator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000005F /* EngineeringLabSimulator.swift */; };
+		AA0000010000000000000060 /* GarageHomeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000060 /* GarageHomeSection.swift */; };
+		AA0000010000000000000061 /* GarageChargeCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000061 /* GarageChargeCalculator.swift */; };
+		AA0000010000000000000040 /* Outfit-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000040 /* Outfit-Regular.ttf */; };
+		AA0000010000000000000065 /* epdk-stations-seed.json in Resources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000065 /* epdk-stations-seed.json */; };
+		AA0000010000000000000066 /* UserLocationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000066 /* UserLocationService.swift */; };
+		AA0000010000000000000070 /* turkiye-districts.json in Resources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000070 /* turkiye-districts.json */; };
+		AA0000010000000000000067 /* ThemeObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000067 /* ThemeObserver.swift */; };
+		AA0000010000000000000068 /* BlogTocExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000068 /* BlogTocExtractor.swift */; };
+		AA0000010000000000000069 /* ArticleTocView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000069 /* ArticleTocView.swift */; };
+		AA000001000000000000006A /* CachedAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000006A /* CachedAsyncImage.swift */; };
+		AA000001000000000000006B /* LegalPageLayoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000006B /* LegalPageLayoutView.swift */; };
+		AA000001000000000000006C /* WebShellComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000006C /* WebShellComponents.swift */; };
+		AA000001000000000000006D /* GuestGarageGateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB000001000000000000006D /* GuestGarageGateView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BB0000010000000000000001 /* OtoMenzilApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtoMenzilApp.swift; sourceTree = "<group>"; };
+		BB0000010000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000003 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		BB0000010000000000000004 /* Car.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Car.swift; sourceTree = "<group>"; };
+		BB0000010000000000000005 /* BlogPost.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogPost.swift; sourceTree = "<group>"; };
+		BB0000010000000000000006 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		BB0000010000000000000007 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000008 /* CarListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarListView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000009 /* CarDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarDetailView.swift; sourceTree = "<group>"; };
+		BB000001000000000000000A /* SharedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedViews.swift; sourceTree = "<group>"; };
+		BB000001000000000000000B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB000001000000000000000C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB000001000000000000000D /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BB000001000000000000000E /* CarPriceFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPriceFormatter.swift; sourceTree = "<group>"; };
+		BB000001000000000000000F /* CarPriceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarPriceView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000010 /* CarSpecDeckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSpecDeckView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000011 /* CarCatalogCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarCatalogCardView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000012 /* ShellModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShellModels.swift; sourceTree = "<group>"; };
+		BB0000010000000000000013 /* AppNavigationStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigationStore.swift; sourceTree = "<group>"; };
+		BB0000010000000000000014 /* SiteLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteLogoView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000015 /* SiteNavbarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteNavbarView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000016 /* ToolsSubnavView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsSubnavView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000017 /* MobileDrawerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileDrawerView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000018 /* AppShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShellView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000019 /* WebHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebHomeView.swift; sourceTree = "<group>"; };
+		BB000001000000000000001A /* SiteBootstrap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SiteBootstrap.swift; sourceTree = "<group>"; };
+		BB000001000000000000001B /* WebFilterField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebFilterField.swift; sourceTree = "<group>"; };
+		BB000001000000000000001C /* BrandLogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandLogoView.swift; sourceTree = "<group>"; };
+		BB000001000000000000001D /* CarCardIdentityView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarCardIdentityView.swift; sourceTree = "<group>"; };
+		BB000001000000000000001E /* CarSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSearchEngine.swift; sourceTree = "<group>"; };
+		BB000001000000000000001F /* CarSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSearchView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000020 /* CompareView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000021 /* BrandsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrandsView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000022 /* RankedCarsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RankedCarsView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000023 /* OtvCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtvCalculator.swift; sourceTree = "<group>"; };
+		BB0000010000000000000024 /* OtvExemptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtvExemptionView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000025 /* MtvCalculationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MtvCalculationView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000026 /* AuthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModels.swift; sourceTree = "<group>"; };
+		BB0000010000000000000027 /* AuthStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthStore.swift; sourceTree = "<group>"; };
+		BB0000010000000000000028 /* AuthModalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthModalView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000062 /* GarageOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageOnboardingView.swift; sourceTree = "<group>"; };
+		BB00000100000000000000A1 /* AuthLaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthLaunchView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000063 /* PageLoadingOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageLoadingOverlay.swift; sourceTree = "<group>"; };
+		BB0000010000000000000064 /* UsernameOnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsernameOnboardingView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000029 /* HTMLContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTMLContentView.swift; sourceTree = "<group>"; };
+		BB000001000000000000002A /* BlogArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogArchiveView.swift; sourceTree = "<group>"; };
+		BB000001000000000000002B /* BlogDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogDetailView.swift; sourceTree = "<group>"; };
+		BB000001000000000000002C /* ToolViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolViews.swift; sourceTree = "<group>"; };
+		BB000001000000000000002D /* VehicleLoanCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleLoanCalculator.swift; sourceTree = "<group>"; };
+		BB000001000000000000002F /* EngagementModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngagementModels.swift; sourceTree = "<group>"; };
+		BB0000010000000000000030 /* EngagementAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngagementAPI.swift; sourceTree = "<group>"; };
+		BB0000010000000000000031 /* ChargingSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChargingSimulator.swift; sourceTree = "<group>"; };
+		BB0000010000000000000032 /* EngagementViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngagementViews.swift; sourceTree = "<group>"; };
+		BB0000010000000000000033 /* AppFont.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFont.swift; sourceTree = "<group>"; };
+		BB0000010000000000000034 /* AdvancedSearchModalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdvancedSearchModalView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000035 /* WebCommentsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebCommentsSection.swift; sourceTree = "<group>"; };
+		BB0000010000000000000036 /* GoogleSignInButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleSignInButton.swift; sourceTree = "<group>"; };
+		BB0000010000000000000037 /* EpdkStationsData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpdkStationsData.swift; sourceTree = "<group>"; };
+		BB0000010000000000000038 /* ComparisonBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComparisonBuilder.swift; sourceTree = "<group>"; };
+		BB0000010000000000000039 /* StationsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StationsView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000041 /* BlogPostCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogPostCardView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000042 /* LocalAuthSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalAuthSession.swift; sourceTree = "<group>"; };
+		BB0000010000000000000043 /* MobileCampaignManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileCampaignManager.swift; sourceTree = "<group>"; };
+		BB0000010000000000000044 /* CarTechSpecBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarTechSpecBuilder.swift; sourceTree = "<group>"; };
+		BB0000010000000000000045 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		BB0000010000000000000046 /* MobileCampaignPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileCampaignPopupView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000047 /* MtvCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MtvCalculator.swift; sourceTree = "<group>"; };
+		BB0000010000000000000048 /* ToastBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToastBannerView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000049 /* CompareCarModelPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompareCarModelPicker.swift; sourceTree = "<group>"; };
+		BB000001000000000000004A /* VehicleLoanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleLoanView.swift; sourceTree = "<group>"; };
+		BB000001000000000000004B /* VehicleLoanGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleLoanGuideView.swift; sourceTree = "<group>"; };
+		BB000001000000000000004C /* PushNotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PushNotificationService.swift; sourceTree = "<group>"; };
+		BB0000010000000000000050 /* AccountViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountViews.swift; sourceTree = "<group>"; };
+		BB0000010000000000000051 /* DataVerificationBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataVerificationBadgeView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000052 /* WebArticleTable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebArticleTable.swift; sourceTree = "<group>"; };
+		BB0000010000000000000053 /* AppBootstrapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBootstrapView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000054 /* BottomTabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BottomTabBarView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000055 /* ProfileMenuPopover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileMenuPopover.swift; sourceTree = "<group>"; };
+		BB0000010000000000000056 /* ShellBootstrapCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShellBootstrapCache.swift; sourceTree = "<group>"; };
+		BB0000010000000000000057 /* AdSlotModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdSlotModels.swift; sourceTree = "<group>"; };
+		BB0000010000000000000058 /* AdSlotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdSlotView.swift; sourceTree = "<group>"; };
+		BB0000010000000000000059 /* CarDetailPricePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarDetailPricePanel.swift; sourceTree = "<group>"; };
+		BB000001000000000000005A /* CarSummaryCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSummaryCardView.swift; sourceTree = "<group>"; };
+		BB000001000000000000005B /* EngineeringLabSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineeringLabSection.swift; sourceTree = "<group>"; };
+		BB000001000000000000005C /* AppPreferencesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPreferencesStore.swift; sourceTree = "<group>"; };
+		BB000001000000000000005D /* SimilarCarsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SimilarCarsEngine.swift; sourceTree = "<group>"; };
+		BB000001000000000000005E /* CarSummaryBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarSummaryBuilder.swift; sourceTree = "<group>"; };
+		BB000001000000000000005F /* EngineeringLabSimulator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EngineeringLabSimulator.swift; sourceTree = "<group>"; };
+		BB0000010000000000000060 /* GarageHomeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageHomeSection.swift; sourceTree = "<group>"; };
+		BB0000010000000000000061 /* GarageChargeCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageChargeCalculator.swift; sourceTree = "<group>"; };
+		BB0000010000000000000065 /* epdk-stations-seed.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "epdk-stations-seed.json"; sourceTree = "<group>"; };
+		BB0000010000000000000066 /* UserLocationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserLocationService.swift; sourceTree = "<group>"; };
+		BB0000010000000000000070 /* turkiye-districts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "turkiye-districts.json"; sourceTree = "<group>"; };
+		BB0000010000000000000067 /* ThemeObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeObserver.swift; sourceTree = "<group>"; };
+		BB0000010000000000000068 /* BlogTocExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlogTocExtractor.swift; sourceTree = "<group>"; };
+		BB0000010000000000000069 /* ArticleTocView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArticleTocView.swift; sourceTree = "<group>"; };
+		BB000001000000000000006A /* CachedAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImage.swift; sourceTree = "<group>"; };
+		BB000001000000000000006B /* LegalPageLayoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegalPageLayoutView.swift; sourceTree = "<group>"; };
+		BB000001000000000000006C /* WebShellComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebShellComponents.swift; sourceTree = "<group>"; };
+		BB000001000000000000006D /* GuestGarageGateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuestGarageGateView.swift; sourceTree = "<group>"; };
+		BB000001000000000000004D /* OtoMenzil.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = OtoMenzil.entitlements; sourceTree = "<group>"; };
+		BB0000010000000000000040 /* Outfit-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Outfit-Regular.ttf"; sourceTree = "<group>"; };
+		CC0000010000000000000001 /* OtoMenzil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OtoMenzil.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DD0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EE0000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				EE0000010000000000000002 /* OtoMenzil */,
+				EE0000010000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000002 /* OtoMenzil */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* OtoMenzilApp.swift */,
+				BB0000010000000000000002 /* ContentView.swift */,
+				BB0000010000000000000003 /* Config.swift */,
+				EE0000010000000000000004 /* Models */,
+				EE000001000000000000000A /* Store */,
+				EE0000010000000000000005 /* Services */,
+				EE0000010000000000000007 /* Theme */,
+				EE0000010000000000000008 /* Utils */,
+				EE0000010000000000000009 /* Components */,
+				EE0000010000000000000006 /* Views */,
+				EE000001000000000000000D /* Resources */,
+				BB000001000000000000000B /* Assets.xcassets */,
+				BB000001000000000000000C /* Info.plist */,
+				BB000001000000000000004D /* OtoMenzil.entitlements */,
+			);
+			path = OtoMenzil;
+			sourceTree = "<group>";
+		};
+		EE000001000000000000000D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EE000001000000000000000E /* Fonts */,
+				BB0000010000000000000065 /* epdk-stations-seed.json */,
+				BB0000010000000000000070 /* turkiye-districts.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EE000001000000000000000E /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000040 /* Outfit-Regular.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000010000000000000001 /* OtoMenzil.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000004 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000004 /* Car.swift */,
+				BB0000010000000000000005 /* BlogPost.swift */,
+				BB0000010000000000000012 /* ShellModels.swift */,
+				BB0000010000000000000057 /* AdSlotModels.swift */,
+				BB0000010000000000000026 /* AuthModels.swift */,
+				BB000001000000000000002F /* EngagementModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EE000001000000000000000A /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000013 /* AppNavigationStore.swift */,
+				BB0000010000000000000027 /* AuthStore.swift */,
+				BB0000010000000000000042 /* LocalAuthSession.swift */,
+				BB0000010000000000000043 /* MobileCampaignManager.swift */,
+				BB0000010000000000000056 /* ShellBootstrapCache.swift */,
+				BB000001000000000000005C /* AppPreferencesStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000005 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000006 /* APIClient.swift */,
+				BB0000010000000000000030 /* EngagementAPI.swift */,
+				BB000001000000000000004C /* PushNotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000006 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE000001000000000000000C /* Auth */,
+				EE000001000000000000000B /* Shell */,
+				BB0000010000000000000019 /* WebHomeView.swift */,
+				BB000001000000000000001F /* CarSearchView.swift */,
+				BB0000010000000000000020 /* CompareView.swift */,
+				BB0000010000000000000034 /* AdvancedSearchModalView.swift */,
+				BB0000010000000000000039 /* StationsView.swift */,
+				BB0000010000000000000021 /* BrandsView.swift */,
+				BB0000010000000000000022 /* RankedCarsView.swift */,
+				BB0000010000000000000024 /* OtvExemptionView.swift */,
+				BB0000010000000000000025 /* MtvCalculationView.swift */,
+				BB000001000000000000004A /* VehicleLoanView.swift */,
+				BB000001000000000000004B /* VehicleLoanGuideView.swift */,
+				BB0000010000000000000050 /* AccountViews.swift */,
+				BB0000010000000000000060 /* GarageHomeSection.swift */,
+				BB000001000000000000002A /* BlogArchiveView.swift */,
+				BB000001000000000000002B /* BlogDetailView.swift */,
+				BB000001000000000000002C /* ToolViews.swift */,
+				BB0000010000000000000008 /* CarListView.swift */,
+				BB0000010000000000000009 /* CarDetailView.swift */,
+				BB000001000000000000000A /* SharedViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		EE000001000000000000000C /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000028 /* AuthModalView.swift */,
+				BB0000010000000000000062 /* GarageOnboardingView.swift */,
+				BB00000100000000000000A1 /* AuthLaunchView.swift */,
+				BB0000010000000000000064 /* UsernameOnboardingView.swift */,
+				BB0000010000000000000036 /* GoogleSignInButton.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		EE000001000000000000000B /* Shell */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000018 /* AppShellView.swift */,
+				BB0000010000000000000014 /* SiteLogoView.swift */,
+				BB0000010000000000000015 /* SiteNavbarView.swift */,
+				BB0000010000000000000016 /* ToolsSubnavView.swift */,
+				BB0000010000000000000017 /* MobileDrawerView.swift */,
+				BB0000010000000000000046 /* MobileCampaignPopupView.swift */,
+				BB0000010000000000000053 /* AppBootstrapView.swift */,
+				BB0000010000000000000063 /* PageLoadingOverlay.swift */,
+				BB0000010000000000000054 /* BottomTabBarView.swift */,
+				BB0000010000000000000055 /* ProfileMenuPopover.swift */,
+			);
+			path = Shell;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000007 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001000000000000000D /* AppTheme.swift */,
+				BB0000010000000000000033 /* AppFont.swift */,
+				BB0000010000000000000067 /* ThemeObserver.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000008 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001000000000000000E /* CarPriceFormatter.swift */,
+				BB000001000000000000001A /* SiteBootstrap.swift */,
+				BB000001000000000000001E /* CarSearchEngine.swift */,
+				BB0000010000000000000023 /* OtvCalculator.swift */,
+				BB000001000000000000002D /* VehicleLoanCalculator.swift */,
+				BB0000010000000000000031 /* ChargingSimulator.swift */,
+				BB0000010000000000000037 /* EpdkStationsData.swift */,
+				BB0000010000000000000066 /* UserLocationService.swift */,
+				BB0000010000000000000038 /* ComparisonBuilder.swift */,
+				BB0000010000000000000044 /* CarTechSpecBuilder.swift */,
+				BB0000010000000000000047 /* MtvCalculator.swift */,
+				BB000001000000000000005D /* SimilarCarsEngine.swift */,
+				BB000001000000000000005E /* CarSummaryBuilder.swift */,
+				BB000001000000000000005F /* EngineeringLabSimulator.swift */,
+				BB0000010000000000000061 /* GarageChargeCalculator.swift */,
+				BB0000010000000000000068 /* BlogTocExtractor.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		EE0000010000000000000009 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BB000001000000000000000F /* CarPriceView.swift */,
+				BB0000010000000000000010 /* CarSpecDeckView.swift */,
+				BB0000010000000000000011 /* CarCatalogCardView.swift */,
+				BB000001000000000000001B /* WebFilterField.swift */,
+				BB000001000000000000001C /* BrandLogoView.swift */,
+				BB000001000000000000001D /* CarCardIdentityView.swift */,
+				BB0000010000000000000029 /* HTMLContentView.swift */,
+				BB0000010000000000000032 /* EngagementViews.swift */,
+				BB0000010000000000000035 /* WebCommentsSection.swift */,
+				BB0000010000000000000041 /* BlogPostCardView.swift */,
+				BB0000010000000000000045 /* ShareSheet.swift */,
+				BB0000010000000000000048 /* ToastBannerView.swift */,
+				BB0000010000000000000049 /* CompareCarModelPicker.swift */,
+				BB0000010000000000000051 /* DataVerificationBadgeView.swift */,
+				BB0000010000000000000052 /* WebArticleTable.swift */,
+				BB0000010000000000000058 /* AdSlotView.swift */,
+				BB0000010000000000000059 /* CarDetailPricePanel.swift */,
+				BB000001000000000000005A /* CarSummaryCardView.swift */,
+				BB000001000000000000005B /* EngineeringLabSection.swift */,
+				BB0000010000000000000069 /* ArticleTocView.swift */,
+				BB000001000000000000006A /* CachedAsyncImage.swift */,
+				BB000001000000000000006B /* LegalPageLayoutView.swift */,
+				BB000001000000000000006C /* WebShellComponents.swift */,
+				BB000001000000000000006D /* GuestGarageGateView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FF0000010000000000000001 /* OtoMenzil */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000010000000000000002 /* Build configuration list for PBXNativeTarget "OtoMenzil" */;
+			buildPhases = (
+				FF0000010000000000000003 /* Sources */,
+				DD0000010000000000000001 /* Frameworks */,
+				FF0000010000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = OtoMenzil;
+			productName = OtoMenzil;
+			productReference = CC0000010000000000000001 /* OtoMenzil.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		GG0000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					FF0000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = GG0000010000000000000002 /* Build configuration list for PBXProject "OtoMenzil" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				Base,
+			);
+			mainGroup = EE0000010000000000000001;
+			productRefGroup = EE0000010000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FF0000010000000000000001 /* OtoMenzil */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FF0000010000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000001000000000000000B /* Assets.xcassets in Resources */,
+				AA0000010000000000000040 /* Outfit-Regular.ttf in Resources */,
+				AA0000010000000000000065 /* epdk-stations-seed.json in Resources */,
+				AA0000010000000000000070 /* turkiye-districts.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF0000010000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* OtoMenzilApp.swift in Sources */,
+				AA0000010000000000000002 /* ContentView.swift in Sources */,
+				AA0000010000000000000003 /* Config.swift in Sources */,
+				AA0000010000000000000004 /* Car.swift in Sources */,
+				AA0000010000000000000005 /* BlogPost.swift in Sources */,
+				AA0000010000000000000011 /* ShellModels.swift in Sources */,
+				AA0000010000000000000012 /* AppNavigationStore.swift in Sources */,
+				AA0000010000000000000006 /* APIClient.swift in Sources */,
+				AA0000010000000000000017 /* AppShellView.swift in Sources */,
+				AA0000010000000000000013 /* SiteLogoView.swift in Sources */,
+				AA0000010000000000000014 /* SiteNavbarView.swift in Sources */,
+				AA0000010000000000000015 /* ToolsSubnavView.swift in Sources */,
+				AA0000010000000000000016 /* MobileDrawerView.swift in Sources */,
+				AA0000010000000000000018 /* WebHomeView.swift in Sources */,
+				AA0000010000000000000019 /* SiteBootstrap.swift in Sources */,
+				AA000001000000000000001B /* WebFilterField.swift in Sources */,
+				AA000001000000000000001C /* BrandLogoView.swift in Sources */,
+				AA000001000000000000001D /* CarCardIdentityView.swift in Sources */,
+				AA000001000000000000001E /* CarSearchEngine.swift in Sources */,
+				AA000001000000000000001F /* CarSearchView.swift in Sources */,
+				AA0000010000000000000020 /* CompareView.swift in Sources */,
+				AA0000010000000000000021 /* BrandsView.swift in Sources */,
+				AA0000010000000000000022 /* RankedCarsView.swift in Sources */,
+				AA0000010000000000000023 /* OtvCalculator.swift in Sources */,
+				AA0000010000000000000024 /* OtvExemptionView.swift in Sources */,
+				AA0000010000000000000025 /* MtvCalculationView.swift in Sources */,
+				AA0000010000000000000026 /* AuthModels.swift in Sources */,
+				AA0000010000000000000027 /* AuthStore.swift in Sources */,
+				AA0000010000000000000028 /* AuthModalView.swift in Sources */,
+				AA0000010000000000000062 /* GarageOnboardingView.swift in Sources */,
+				AA00000100000000000000A1 /* AuthLaunchView.swift in Sources */,
+				AA0000010000000000000064 /* UsernameOnboardingView.swift in Sources */,
+				AA0000010000000000000029 /* HTMLContentView.swift in Sources */,
+				AA000001000000000000002A /* BlogArchiveView.swift in Sources */,
+				AA000001000000000000002B /* BlogDetailView.swift in Sources */,
+				AA000001000000000000002C /* ToolViews.swift in Sources */,
+				AA000001000000000000002D /* VehicleLoanCalculator.swift in Sources */,
+				AA000001000000000000002F /* EngagementModels.swift in Sources */,
+				AA0000010000000000000030 /* EngagementAPI.swift in Sources */,
+				AA0000010000000000000031 /* ChargingSimulator.swift in Sources */,
+				AA0000010000000000000032 /* EngagementViews.swift in Sources */,
+				AA0000010000000000000033 /* AppFont.swift in Sources */,
+				AA0000010000000000000034 /* AdvancedSearchModalView.swift in Sources */,
+				AA0000010000000000000035 /* WebCommentsSection.swift in Sources */,
+				AA0000010000000000000041 /* BlogPostCardView.swift in Sources */,
+				AA0000010000000000000042 /* LocalAuthSession.swift in Sources */,
+				AA0000010000000000000043 /* MobileCampaignManager.swift in Sources */,
+				AA0000010000000000000044 /* CarTechSpecBuilder.swift in Sources */,
+				AA0000010000000000000045 /* ShareSheet.swift in Sources */,
+				AA0000010000000000000046 /* MobileCampaignPopupView.swift in Sources */,
+				AA0000010000000000000047 /* MtvCalculator.swift in Sources */,
+				AA0000010000000000000048 /* ToastBannerView.swift in Sources */,
+				AA0000010000000000000049 /* CompareCarModelPicker.swift in Sources */,
+				AA000001000000000000004A /* VehicleLoanView.swift in Sources */,
+				AA000001000000000000004B /* VehicleLoanGuideView.swift in Sources */,
+				AA000001000000000000004C /* PushNotificationService.swift in Sources */,
+				AA0000010000000000000050 /* AccountViews.swift in Sources */,
+				AA0000010000000000000051 /* DataVerificationBadgeView.swift in Sources */,
+				AA0000010000000000000052 /* WebArticleTable.swift in Sources */,
+				AA0000010000000000000053 /* AppBootstrapView.swift in Sources */,
+				AA0000010000000000000063 /* PageLoadingOverlay.swift in Sources */,
+				AA0000010000000000000054 /* BottomTabBarView.swift in Sources */,
+				AA0000010000000000000055 /* ProfileMenuPopover.swift in Sources */,
+				AA0000010000000000000056 /* ShellBootstrapCache.swift in Sources */,
+				AA0000010000000000000057 /* AdSlotModels.swift in Sources */,
+				AA0000010000000000000058 /* AdSlotView.swift in Sources */,
+				AA0000010000000000000059 /* CarDetailPricePanel.swift in Sources */,
+				AA000001000000000000005A /* CarSummaryCardView.swift in Sources */,
+				AA000001000000000000005B /* EngineeringLabSection.swift in Sources */,
+				AA000001000000000000005C /* AppPreferencesStore.swift in Sources */,
+				AA000001000000000000005D /* SimilarCarsEngine.swift in Sources */,
+				AA000001000000000000005E /* CarSummaryBuilder.swift in Sources */,
+				AA000001000000000000005F /* EngineeringLabSimulator.swift in Sources */,
+				AA0000010000000000000060 /* GarageHomeSection.swift in Sources */,
+				AA0000010000000000000061 /* GarageChargeCalculator.swift in Sources */,
+				AA0000010000000000000036 /* GoogleSignInButton.swift in Sources */,
+				AA0000010000000000000037 /* EpdkStationsData.swift in Sources */,
+				AA0000010000000000000066 /* UserLocationService.swift in Sources */,
+				AA0000010000000000000067 /* ThemeObserver.swift in Sources */,
+				AA0000010000000000000068 /* BlogTocExtractor.swift in Sources */,
+				AA0000010000000000000069 /* ArticleTocView.swift in Sources */,
+				AA000001000000000000006A /* CachedAsyncImage.swift in Sources */,
+				AA000001000000000000006B /* LegalPageLayoutView.swift in Sources */,
+				AA000001000000000000006C /* WebShellComponents.swift in Sources */,
+				AA000001000000000000006D /* GuestGarageGateView.swift in Sources */,
+				AA0000010000000000000038 /* ComparisonBuilder.swift in Sources */,
+				AA0000010000000000000039 /* StationsView.swift in Sources */,
+				AA0000010000000000000008 /* CarListView.swift in Sources */,
+				AA0000010000000000000009 /* CarDetailView.swift in Sources */,
+				AA000001000000000000000A /* SharedViews.swift in Sources */,
+				AA000001000000000000000C /* AppTheme.swift in Sources */,
+				AA000001000000000000000D /* CarPriceFormatter.swift in Sources */,
+				AA000001000000000000000E /* CarPriceView.swift in Sources */,
+				AA000001000000000000000F /* CarSpecDeckView.swift in Sources */,
+				AA0000010000000000000010 /* CarCatalogCardView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		HH0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		HH0000010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		HH0000010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_ENTITLEMENTS = OtoMenzil/OtoMenzil.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OtoMenzil/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otomenzil.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		HH0000010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				CODE_SIGN_ENTITLEMENTS = OtoMenzil/OtoMenzil.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = OtoMenzil/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.otomenzil.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000002 /* Build configuration list for PBXNativeTarget "OtoMenzil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				HH0000010000000000000003 /* Debug */,
+				HH0000010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		GG0000010000000000000002 /* Build configuration list for PBXProject "OtoMenzil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				HH0000010000000000000001 /* Debug */,
+				HH0000010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = GG0000010000000000000001 /* Project object */;
+}
